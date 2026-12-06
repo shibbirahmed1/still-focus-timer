@@ -24,7 +24,7 @@ GitHub Pages project sites live at `https://<owner>.github.io/<repo>/`, so asset
 ## What the workflow does
 
 ```
-checkout → setup-node (cached) → npm ci → npm run lint → npm test -- --run
+checkout → setup-node (Node 22, cached) → npm ci → npm run lint → npm test -- --run
 → configure-pages → npm run build → touch out/.nojekyll → upload-pages-artifact → deploy-pages
 ```
 
